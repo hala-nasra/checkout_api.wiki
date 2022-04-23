@@ -62,11 +62,11 @@ Never share your secret keys. Keep them guarded and secure.</p>
 <p>To <a href="#0" target="blank">pay out to a card</a>, specify the destination of your payout using the <code>destination.type</code> field, along with the destination-specific data.</p>
 <p>To verify the success of the payment, check the <code>approved</code> field in the response.</p>
 </div>
-[GitHub]
+`#00#Demo Section 2#fas fa-home#`
+
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
 <script>
 $(document).ready(function(){
-  $("button").click(function(){
     $("p").css("background-color", "yellow");
   });
 });
